@@ -3,7 +3,7 @@
  "package": "aardwolf",
  "version": "1.0.0",
  "title": "مكتبة aardwolf للغة APL",
- "description": "مكتبة aardwolf للغة APL. كلمات عربية للغة APL تلف حزمة aardwolf.",
+ "description": "تنفيذ بروتوكول RDP غير متزامن بأسماء عربية: حزم الجلسة ورسائلها، وتحويلها من بايتات وإليها.",
  "entry": "aardwolf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
