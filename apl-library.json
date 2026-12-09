@@ -1,20 +1,20 @@
 {
-  "name": "aardwolf",
-  "package": "aardwolf",
-  "version": "1.0.0",
-  "title": "مكتبة aardwolf — مكتبة aardwolf للغة APL للغة APL",
-  "description": "مكتبة aardwolf للغة APL. كلمات عربية للغة APL تلف حزمة aardwolf.",
-  "entry": "aardwolf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aardwolf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aardwolf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aardwolf"
+ "name": "aardwolf",
+ "package": "aardwolf",
+ "version": "1.0.0",
+ "title": "مكتبة aardwolf للغة APL",
+ "description": "مكتبة aardwolf للغة APL. كلمات عربية للغة APL تلف حزمة aardwolf.",
+ "entry": "aardwolf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aardwolf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aardwolf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aardwolf"
 }
